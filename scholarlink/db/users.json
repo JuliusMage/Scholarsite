@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1",
+    "name": "Alice",
+    "email": "alice@example.com",
+    "password_hash": "$2b$10$f9h3j3k4l5m6n7o8p9q0ru.PCd.Z/uUi.gP/w2.Y5a/N5c2m6K3O."
+  },
+  {
+    "id": "2",
+    "name": "Bob",
+    "email": "bob@example.com",
+    "password_hash": "$2b$10$a1b2c3d4e5f6g7h8i9j0ku.PCd.Z/uUi.gP/w2.Y5a/N5c2m6K3O."
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1",
+    "title": "Future Leaders Scholarship",
+    "description": "A scholarship for students who demonstrate exceptional leadership potential.",
+    "country": "USA",
+    "category": "Leadership",
+    "degree_level": "Undergraduate",
+    "deadline": "2025-12-31",
+    "link": "https://example.com/scholarship1",
+    "provider": "Future Leaders Foundation",
+    "tags": ["leadership", "undergraduate", "usa"]
+  },
+  {
+    "id": "2",
+    "title": "Women in STEM Scholarship",
+    "description": "A scholarship to support women pursuing careers in science, technology, engineering, and mathematics.",
+    "country": "Canada",
+    "category": "STEM",
+    "degree_level": "Graduate",
+    "deadline": "2025-11-30",
+    "link": "https://example.com/scholarship2",
+    "provider": "STEMinists Org",
+    "tags": ["women", "stem", "graduate", "canada"]
+  },
+  {
+    "id": "3",
+    "title": "Arts & Humanities Grant",
+    "description": "A grant for students with a passion for the arts and humanities.",
+    "country": "UK",
+    "category": "Arts & Humanities",
+    "degree_level": "All",
+    "deadline": "2026-01-15",
+    "link": "https://example.com/scholarship3",
+    "provider": "Creative Minds Foundation",
+    "tags": ["arts", "humanities", "uk"]
+  }
+]
